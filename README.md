@@ -2,7 +2,7 @@
 
 # Jiří Krokviak
 
-**Software engineer** · Czech Republic
+**Head of Backend Engineering | Codexis* · Czech Republic
 
 `Java` · `Python` · `Rust` · `Go` · `Kubernetes`
 
