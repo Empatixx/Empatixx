@@ -6,7 +6,6 @@
 
 `Java` · `Python` · `Rust` · `Go` · `Kubernetes`
 
-[![Website](https://img.shields.io/badge/jirikrokviak.cz-3D4451?style=flat-square)](https://jirikrokviak.cz/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://linkedin.com/in/jirikrokviak)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Empatixx)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/Empatix)
